@@ -308,7 +308,7 @@ def filosofia(t, k):
 
 
 CONTACTOS = [('email', 'Email', 'ruifrcosta@gmail.com'), ('linkedin', 'LinkedIn', 'in/ruifrcosta'),
-             ('portfolio', 'Portfólio', 'ruifrcosta.com'), ('github', 'GitHub', 'ruifrcosta')]
+             ('portfolio', 'Portfólio', 'ruifrcosta-site.vercel.app'), ('github', 'GitHub', 'ruifrcosta')]
 
 
 def contacto_chip(t, k, name, sub):

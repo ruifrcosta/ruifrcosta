@@ -22,7 +22,7 @@
   <img src="assets/chip-linkedin-escuro.svg" alt="LinkedIn" height="52">
 </picture>
 </a>
-<a href="https://ruifrcosta.com">
+<a href="https://ruifrcosta-site.vercel.app">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/chip-portfolio-escuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/chip-portfolio-claro.svg">
@@ -124,7 +124,7 @@
 <summary>Mais sobre os projectos</summary>
 <br>
 
-**NOTHING.** O meu primeiro projecto open source. Uma app Android que junta, num só lugar, música, streaming legal de filmes, séries e canais de TV, treino, leitura, Bíblia, mapas, notícias, motivação, chat, um assistente virtual e o catálogo completo de APIs públicas. Os módulos usam APIs públicas documentadas, com cache e alternativa quando uma API falha. Quando um conteúdo precisa de outra app, o NOTHING avisa se ela não estiver instalada e oferece a loja oficial, a página oficial ou uma alternativa interna. Inclui o tema Ponto para Samsung: fundos em matriz de pontos, cinco widgets nativos e um instalador que aplica tudo com um toque. [Repositório](https://github.com/ruifrcosta/Nothing_to_do_rc)
+**NOTHING.** O meu primeiro projecto open source. Uma app Android que junta, num só lugar, música, streaming legal de filmes, séries e canais de TV, treino, leitura, Bíblia, mapas, notícias, motivação, chat, um assistente virtual e o catálogo completo de APIs públicas. Os módulos usam APIs públicas documentadas, com cache e alternativa quando uma API falha. Quando um conteúdo precisa de outra app, o NOTHING avisa se ela não estiver instalada e oferece a loja oficial, a página oficial ou uma alternativa interna. Inclui o tema Ponto para Samsung: fundos em matriz de pontos, cinco widgets nativos e um instalador que aplica tudo com um toque. [Descarregar o APK](https://github.com/ruifrcosta/Nothing_to_do_rc/releases/latest/download/nothing.apk), [repositório](https://github.com/ruifrcosta/Nothing_to_do_rc)
 
 **OMEGA, Autonomous Engineering Operating System.** Skill orientada para estruturar fluxos de trabalho de engenharia de software com referências técnicas, agentes especializados, memória de projecto e documentação persistente. A documentação cobre arquitectura de software, frontend, backend, infra-estrutura, segurança, dados, agentes de IA, observabilidade, testes e governação técnica. A descrição das capacidades deve ser interpretada de acordo com o código e os exemplos presentes no projecto. [Repositório](https://github.com/ruifrcosta/OMEGA-SKILL)
 
@@ -197,7 +197,7 @@
   <img src="assets/chip-linkedin-escuro.svg" alt="LinkedIn" height="52">
 </picture>
 </a>
-<a href="https://ruifrcosta.com">
+<a href="https://ruifrcosta-site.vercel.app">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/chip-portfolio-escuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/chip-portfolio-claro.svg">
