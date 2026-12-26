@@ -487,7 +487,8 @@ def marcos(t, k, a):
                 col = t['red']
             b.append(f'<circle cx="{cx + R * math.cos(ang):.1f}" cy="{cy + R * math.sin(ang):.1f}" r="3.4" fill="{col}"/>')
         s = fmt(v)
-        pitch = 5.4 if len(s) <= 3 else 4.2
+        units = max(mwidth(s, 1), 1)
+        pitch = min(5.4, 84 / units)
         m, mw = matrix(s, cx - mwidth(s, pitch) / 2, cy - 3 * pitch, pitch, pitch * .38, t['ink'])
         b.append(m)
         b.append(text(cx, 228, lab, 18, t['ink'], anchor='middle'))
