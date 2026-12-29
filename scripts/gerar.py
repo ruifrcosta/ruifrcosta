@@ -190,25 +190,25 @@ def cabecalho(t, k):
     m, nw = matrix('RUI COSTA', 72, 96, 14, 5.2, t['ink'], cls='in')
     b.append(m)
     b.append(f'<circle class="pulse" cx="{72 + nw + 30}" cy="{96 + 6 * 14}" r="8" fill="{t["red"]}"/>')
-    roles = ['DESENVOLVEDOR SAP', 'DESENVOLVEDOR MOBILE', 'SOLUÇÕES WEB E ERP', 'ENTUSIASTA DE TECNOLOGIA']
+    roles = ['FDAIE', 'FORWARD DEPLOYED AI ENGINEER', 'AGENTES DE IA E ORQUESTRAÇÃO', 'APPS MOBILE E WEB COM IA']
     n = len(roles)
     per = 3.2
     cyc = [f'.cyc{{opacity:0;animation:cyc {n * per}s linear infinite}}',
            f'@keyframes cyc{{0%{{opacity:0}}2%{{opacity:1}}{100 / n - 2:.2f}%{{opacity:1}}{100 / n:.2f}%{{opacity:0}}100%{{opacity:0}}}}']
     for i, r in enumerate(roles):
-        mm, _ = matrix(r, 74, 236, 7, 2.5, t['muted'])
+        mm, _ = matrix(r, 74, 240, 5.5, 2.1, t['red'] if i == 0 else t['muted'])
         b.append(f'<g class="cyc" style="animation-delay:{i * per}s">{mm}</g>')
-    b.append(label(72, 330, 'Web, mobile e SAP', t))
+    b.append(label(72, 330, 'FDAIE, Forward Deployed AI Engineer', t))
     b.append(label(W - 72, 330, 'Luanda, Angola', t, 'end'))
     b.append(f'<circle class="pulse" cx="{W - 186}" cy="66" r="5" fill="{t["red"]}"/>')
     b.append(label(W - 72, 71, 'Online', t, 'end', t['ink']))
     body = ''.join(b).replace('</style>', '')
-    out = svg(W, h, body, 'm', 'Rui Costa. Desenvolvedor SAP, desenvolvedor mobile, soluções web e ERP. Luanda, Angola.')
+    out = svg(W, h, body, 'm', 'Rui Costa. FDAIE, Forward Deployed AI Engineer. Agentes de IA e orquestração, apps mobile e web com IA. Luanda, Angola.')
     return out.replace('</style>', ''.join(cyc) + '</style>', 1)
 
 
 SECCOES = [('sobre', 'SOBRE MIM'), ('stack', 'STACK'), ('estatisticas', 'ESTATÍSTICAS'),
-           ('projectos', 'PROJECTOS'), ('contribuicoes', 'CONTRIBUIÇÕES'), ('filosofia', 'FILOSOFIA'),
+           ('projectos', 'PROJECTOS'), ('contribuicoes', 'CONTRIBUIÇÕES'), ('filosofia', 'COMO TRABALHO'),
            ('contacto', 'CONTACTO')]
 
 
@@ -223,11 +223,11 @@ def titulo(t, idx, s):
     return svg(W, h, ''.join(b), 'm', s.title())
 
 
-SOBRE = [('Nome', 'Rui Costa'), ('Localização', 'Luanda, Angola'),
-         ('Formação', 'Desenvolvimento de Sistemas e Engenharia de Software'),
-         ('Área', 'Desenvolvimento web, mobile e soluções SAP')]
-INTERESSES = ['Aplicações empresariais', 'Sistemas ERP e SAP', 'Plataformas mobile', 'Aplicações em tempo real',
-              'Agentes de IA para engenharia', 'Inovação tecnológica']
+SOBRE = [('Nome', 'Rui Costa'), ('Função', 'FDAIE, Forward Deployed AI Engineer'),
+         ('Localização', 'Luanda, Angola'),
+         ('Formação', 'Desenvolvimento de Sistemas e Engenharia de Software')]
+INTERESSES = ['Agentes de IA', 'Modelos locais', 'Orquestração de agentes', 'Sistemas operativos móveis',
+              'Aplicações em tempo real', 'Dados e análise']
 PASSATEMPOS = ['Leitura sobre tecnologia', 'Design de interfaces', 'Projectos pessoais']
 
 
@@ -254,11 +254,12 @@ def sobre(t, k):
 
 
 STACK = [
-    ('Linguagens e frameworks', ['JavaScript', 'TypeScript', 'Python', 'Kotlin', 'React', 'React Native', 'Expo',
-                                 'Node.js', 'Express', 'Next.js', 'HTML5', 'CSS3', 'Tailwind CSS']),
-    ('Bases de dados', ['MySQL', 'MongoDB', 'Firebase', 'Supabase', 'Redis']),
-    ('DevOps e ferramentas', ['Docker', 'Git', 'GitHub Actions', 'AWS', 'Vercel', 'Netlify', 'VS Code', 'Figma']),
-    ('Sistemas empresariais', ['SAP', 'SAP HANA', 'ABAP', 'Integração ERP', 'Business Intelligence']),
+    ('Linguagens e frameworks', ['TypeScript', 'JavaScript', 'Python', 'Kotlin', 'React', 'Next.js', 'React Native',
+                                 'Expo', 'Node.js', 'Tailwind CSS']),
+    ('IA e agentes', ['llama.cpp', 'Modelos locais GGUF', 'MCP', 'Agentes e skills', 'Orquestração multi-agente',
+                      'RAG']),
+    ('Dados e backend', ['Supabase', 'Neon', 'PostgreSQL', 'MongoDB', 'Edge Functions', 'Realtime']),
+    ('DevOps e ferramentas', ['Docker', 'Git', 'GitHub Actions', 'Vercel', 'Cloudflare', 'EAS', 'Figma']),
 ]
 
 
@@ -285,9 +286,9 @@ def stack(t, k):
     return svg(W, h, ''.join(b), 'gm', alt)
 
 
-FILOSOFIA = [('Código limpo', 'Escrevo código limpo, legível e bem documentado, que se mantém e evolui com facilidade.'),
-             ('Inovação constante', 'Exploro novas tecnologias e abordagens para encontrar soluções mais eficientes.'),
-             ('Aprendizagem contínua', 'Mantenho o compromisso de aprender sempre e de me actualizar em tecnologias e metodologias.')]
+FILOSOFIA = [('Perto do problema', 'Trabalho junto de quem usa o sistema e levo a IA até ao ambiente real do negócio.'),
+             ('IA em produção', 'Entrego sistemas que correm, com testes, registos e decisões humanas nos pontos críticos.'),
+             ('Dados sob controlo', 'Uso modelos locais e dados no dispositivo sempre que a privacidade o exige.')]
 
 
 def filosofia(t, k):
@@ -303,7 +304,7 @@ def filosofia(t, k):
         b.append(text(x + pad, 148, title, 25, t['ink']))
         for j, ln in enumerate(wrap(body, 19, cw - 2 * pad)):
             b.append(text(x + pad, 194 + j * 28, ln, 19, t['muted']))
-    alt = 'Filosofia de desenvolvimento. ' + ' '.join(f'{a}: {v}' for a, v in FILOSOFIA)
+    alt = 'Como trabalho. ' + ' '.join(f'{a}: {v}' for a, v in FILOSOFIA)
     return svg(W, h, ''.join(b), 'g', alt)
 
 
@@ -336,8 +337,40 @@ def rodape(t, k):
     h = 90
     b = [dotgrid(0, 0, W, 40, 20, t['dim'], 1.6)]
     b.append(f'<circle class="pulse" cx="{W / 2}" cy="20" r="5" fill="{t["red"]}"/>')
-    b.append(label(W / 2, 76, 'Rui Costa, Luanda', t, 'middle'))
-    return svg(W, h, ''.join(b), 'm', 'Rui Costa, Luanda')
+    b.append(label(W / 2, 76, 'Rui Costa, FDAIE, Luanda', t, 'middle'))
+    return svg(W, h, ''.join(b), 'm', 'Rui Costa, FDAIE, Luanda')
+
+
+ECOSSISTEMA = [
+    ('FDAIE OS', 'Sistema operativo móvel leve e agêntico, em preparação a partir do NOTHING.'),
+    ('FDE/AI', 'Marca de roupa streetwear Forward Deployed AI Engineering.'),
+    ('SANARA', 'Plataforma de saúde para instituições.'),
+    ('Kilamba', 'Comércio local e entregas de proximidade na Centralidade do Kilamba.'),
+    ('Gateway WhatsApp', 'Liga contas WhatsApp a sites de clientes por código QR.'),
+    ('OpenBot Local', 'Fork do OpenBot que corre sem dependências externas, com modelo local.'),
+    ('Jarvis', 'PMO pessoal e gestão de portefólio de projectos.'),
+    ('OSAM', 'Os à Medida, empresa de tecnologia concebida para a realidade de cada negócio.'),
+]
+
+
+def ecossistema(t, k):
+    gap, pad = 20, 32
+    cw = (W - gap) / 2
+    th = 150
+    rows = (len(ECOSSISTEMA) + 1) // 2
+    top = 70
+    b = [label(0, 30, 'Em construção', t), label(W, 30, f'{len(ECOSSISTEMA):02d} projectos', t, 'end', t['ink'])]
+    for i, (nome, desc) in enumerate(ECOSSISTEMA):
+        x = (i % 2) * (cw + gap)
+        y = top + (i // 2) * (th + gap)
+        b.append(card(x, y, cw, th, t, 26))
+        b.append(f'<circle cx="{x + pad + 5}" cy="{y + 46}" r="5" fill="{t["red"] if i == 0 else t["dim"]}"/>')
+        b.append(text(x + pad + 22, y + 54, nome, 24, t['ink']))
+        for j, ln in enumerate(wrap(desc, 18, cw - 2 * pad)[:2]):
+            b.append(text(x + pad, y + 94 + j * 26, ln, 18, t['muted']))
+    h = top + rows * th + (rows - 1) * gap
+    alt = 'Outros projectos em construção. ' + ' '.join(f'{a}: {d}' for a, d in ECOSSISTEMA)
+    return svg(W, int(h), ''.join(b), 'gm', alt)
 
 
 def estaticos(out):
@@ -347,7 +380,7 @@ def estaticos(out):
         for i, (slug, s) in enumerate(SECCOES, 1):
             (out / f'titulo-{slug}-{k}.svg').write_text(titulo(t, i, s), encoding='utf-8')
         for name, fn in [('sobre', sobre), ('stack', stack), ('filosofia', filosofia), ('contacto', contacto),
-                         ('rodape', rodape)]:
+                         ('rodape', rodape), ('ecossistema', ecossistema)]:
             (out / f'{name}-{k}.svg').write_text(fn(t, k), encoding='utf-8')
         for slug, name, sub in CONTACTOS:
             (out / f'chip-{slug}-{k}.svg').write_text(contacto_chip(t, k, name, sub), encoding='utf-8')
@@ -565,8 +598,8 @@ def contribuicoes(t, k, a):
 
 PROJECTOS = {
     'Nothing_to_do_rc': dict(nome='NOTHING', tag='Primeiro projecto open source',
-                             desc='App Android que junta música, streaming legal, treino, leitura, Bíblia, mapas, notícias, motivação, chat, assistente e o catálogo de APIs públicas, com o tema Ponto para Samsung.',
-                             chips=['Expo', 'React Native', 'TypeScript', 'Kotlin', 'APIs públicas']),
+                             desc='Launcher Android com 21 apps próprias e o FDAIE, um assistente de IA que corre no telefone com modelo local, planeia os passos e usa as apps com confirmação do utilizador.',
+                             chips=['Expo', 'React Native', 'TypeScript', 'Kotlin', 'llama.cpp']),
     'OMEGA-SKILL': dict(nome='OMEGA', tag='Engenharia com agentes',
                         desc='Skill que estrutura fluxos de engenharia de software com referências técnicas, agentes especializados, memória de projecto e documentação persistente.',
                         chips=['Arquitectura', 'Agentes', 'Documentação']),

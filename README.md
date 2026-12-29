@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cabecalho-escuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/cabecalho-claro.svg">
-  <img src="assets/cabecalho-escuro.svg" alt="Rui Costa. Desenvolvedor SAP, desenvolvedor mobile, soluções web e ERP. Luanda, Angola." width="100%">
+  <img src="assets/cabecalho-escuro.svg" alt="Rui Costa. FDAIE, Forward Deployed AI Engineer. Agentes de IA e orquestração, apps mobile e web com IA. Luanda, Angola." width="100%">
 </picture>
 
 <br>
@@ -41,6 +41,10 @@
 
 <br>
 
+Sou o Rui Costa, FDAIE (Forward Deployed AI Engineer), em Luanda. Trabalho junto de quem usa os sistemas: desenho, construo e ponho em produção agentes de IA, apps mobile e plataformas web, com modelos locais sempre que os dados o exigem. O FDAIE é também o assistente de IA que corre dentro do NOTHING, o meu primeiro projecto open source.
+
+<br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-sobre-escuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/titulo-sobre-claro.svg">
@@ -50,7 +54,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sobre-escuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/sobre-claro.svg">
-  <img src="assets/sobre-escuro.svg" alt="Rui Costa, Luanda, Angola. Formação em Desenvolvimento de Sistemas e Engenharia de Software. Desenvolvimento web, mobile e soluções SAP. Interesses: aplicações empresariais, sistemas ERP e SAP, plataformas mobile, aplicações em tempo real, agentes de IA para engenharia, inovação tecnológica. Passatempos: leitura sobre tecnologia, design de interfaces, projectos pessoais." width="100%">
+  <img src="assets/sobre-escuro.svg" alt="Rui Costa, FDAIE, Forward Deployed AI Engineer, Luanda, Angola. Formação em Desenvolvimento de Sistemas e Engenharia de Software. Interesses: agentes de IA, modelos locais, orquestração de agentes, sistemas operativos móveis, aplicações em tempo real, dados e análise. Passatempos: leitura sobre tecnologia, design de interfaces, projectos pessoais." width="100%">
 </picture>
 
 <br>
@@ -64,7 +68,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-escuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-claro.svg">
-  <img src="assets/stack-escuro.svg" alt="Linguagens e frameworks: JavaScript, TypeScript, Python, Kotlin, React, React Native, Expo, Node.js, Express, Next.js, HTML5, CSS3, Tailwind CSS. Bases de dados: MySQL, MongoDB, Firebase, Supabase, Redis. DevOps e ferramentas: Docker, Git, GitHub Actions, AWS, Vercel, Netlify, VS Code, Figma. Sistemas empresariais: SAP, SAP HANA, ABAP, integração ERP, Business Intelligence." width="100%">
+  <img src="assets/stack-escuro.svg" alt="Linguagens e frameworks: TypeScript, JavaScript, Python, Kotlin, React, Next.js, React Native, Expo, Node.js, Tailwind CSS. IA e agentes: llama.cpp, Modelos locais GGUF, MCP, Agentes e skills, Orquestração multi-agente, RAG. Dados e backend: Supabase, Neon, PostgreSQL, MongoDB, Edge Functions, Realtime. DevOps e ferramentas: Docker, Git, GitHub Actions, Vercel, Cloudflare, EAS, Figma." width="100%">
 </picture>
 
 <br>
@@ -120,15 +124,32 @@
 </a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ecossistema-escuro.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/ecossistema-claro.svg">
+  <img src="assets/ecossistema-escuro.svg" alt="Outros projectos em construção. FDAIE OS: Sistema operativo móvel leve e agêntico, em preparação a partir do NOTHING. FDE/AI: Marca de roupa streetwear Forward Deployed AI Engineering. SANARA: Plataforma de saúde para instituições. Kilamba: Comércio local e entregas de proximidade na Centralidade do Kilamba. Gateway WhatsApp: Liga contas WhatsApp a sites de clientes por código QR. OpenBot Local: Fork do OpenBot que corre sem dependências externas, com modelo local. Jarvis: PMO pessoal e gestão de portefólio de projectos. OSAM: Os à Medida, empresa de tecnologia concebida para a realidade de cada negócio." width="100%">
+</picture>
+
 <details>
 <summary>Mais sobre os projectos</summary>
 <br>
 
-**NOTHING.** O meu primeiro projecto open source. Uma app Android que junta, num só lugar, música, streaming legal de filmes, séries e canais de TV, treino, leitura, Bíblia, mapas, notícias, motivação, chat, um assistente virtual e o catálogo completo de APIs públicas. Os módulos usam APIs públicas documentadas, com cache e alternativa quando uma API falha. Quando um conteúdo precisa de outra app, o NOTHING avisa se ela não estiver instalada e oferece a loja oficial, a página oficial ou uma alternativa interna. Inclui o tema Ponto para Samsung: fundos em matriz de pontos, cinco widgets nativos e um instalador que aplica tudo com um toque. [Descarregar o APK](https://github.com/ruifrcosta/Nothing_to_do_rc/releases/latest/download/nothing.apk), [repositório](https://github.com/ruifrcosta/Nothing_to_do_rc)
+**NOTHING.** O meu primeiro projecto open source. Um launcher Android com 21 apps próprias no mesmo repositório, cada uma com versão própria: música, streaming legal, treino, leitura, Bíblia, mapas, notícias, conversas cifradas, teclado em português e mais. No centro está o FDAIE, um assistente de IA que corre no telefone com modelo local, planeia os passos, usa as apps e pede confirmação antes de ligar ou enviar mensagens. Inclui o tema Ponto, com fundos em matriz de pontos e widgets nativos. [Descarregar o APK](https://github.com/ruifrcosta/Nothing_to_do_rc/releases/latest/download/nothing.apk), [repositório](https://github.com/ruifrcosta/Nothing_to_do_rc)
 
 **OMEGA, Autonomous Engineering Operating System.** Skill orientada para estruturar fluxos de trabalho de engenharia de software com referências técnicas, agentes especializados, memória de projecto e documentação persistente. A documentação cobre arquitectura de software, frontend, backend, infra-estrutura, segurança, dados, agentes de IA, observabilidade, testes e governação técnica. A descrição das capacidades deve ser interpretada de acordo com o código e os exemplos presentes no projecto. [Repositório](https://github.com/ruifrcosta/OMEGA-SKILL)
 
 **Organizational Orchestrator.** Plugin que organiza agentes como uma empresa: faixas paralelas, portões com prova, painel e decisões humanas. Em desenvolvimento e teste. [Repositório](https://github.com/ruifrcosta/organizational-orchestrator)
+
+**Em construção.**
+
+- **FDAIE OS.** Sistema operativo móvel leve e agêntico, em preparação a partir do NOTHING.
+- **FDE/AI.** Marca de roupa streetwear Forward Deployed AI Engineering.
+- **SANARA.** Plataforma de saúde para instituições.
+- **Kilamba.** Comércio local e entregas de proximidade na Centralidade do Kilamba.
+- **Gateway WhatsApp.** Liga contas WhatsApp a sites de clientes por código QR.
+- **OpenBot Local.** Fork do OpenBot que corre sem dependências externas, com modelo local.
+- **Jarvis.** PMO pessoal e gestão de portefólio de projectos.
+- **OSAM.** Os à Medida, empresa de tecnologia concebida para a realidade de cada negócio.
 
 </details>
 
@@ -157,13 +178,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-filosofia-escuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/titulo-filosofia-claro.svg">
-  <img src="assets/titulo-filosofia-escuro.svg" alt="Filosofia" width="100%">
+  <img src="assets/titulo-filosofia-escuro.svg" alt="Como trabalho" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/filosofia-escuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/filosofia-claro.svg">
-  <img src="assets/filosofia-escuro.svg" alt="Código limpo: escrevo código limpo, legível e bem documentado, que se mantém e evolui com facilidade. Inovação constante: exploro novas tecnologias e abordagens para encontrar soluções mais eficientes. Aprendizagem contínua: mantenho o compromisso de aprender sempre e de me actualizar em tecnologias e metodologias." width="100%">
+  <img src="assets/filosofia-escuro.svg" alt="Perto do problema: trabalho junto de quem usa o sistema e levo a IA até ao ambiente real do negócio. IA em produção: entrego sistemas que correm, com testes, registos e decisões humanas nos pontos críticos. Dados sob controlo: uso modelos locais e dados no dispositivo sempre que a privacidade o exige." width="100%">
 </picture>
 
 <br>
@@ -217,7 +238,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/rodape-escuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/rodape-claro.svg">
-  <img src="assets/rodape-escuro.svg" alt="Rui Costa, Luanda" width="100%">
+  <img src="assets/rodape-escuro.svg" alt="Rui Costa, FDAIE, Luanda" width="100%">
 </picture>
 
 </div>
