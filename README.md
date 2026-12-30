@@ -22,7 +22,7 @@
   <img src="assets/chip-linkedin-escuro.svg" alt="LinkedIn" height="52">
 </picture>
 </a>
-<a href="[https://ruifrcosta-site.vercel.app](https://www.ruircosta.com/)">
+<a href="https://www.ruircosta.com/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/chip-portfolio-escuro.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/chip-portfolio-claro.svg">
